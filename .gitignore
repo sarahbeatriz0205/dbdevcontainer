@@ -1,3 +1,5 @@
 .devcontainer/devcontainer-lock.json
 .vscode/
 utils/f1db-sql-postgresql.sql
+*/env
+*__pycache__
